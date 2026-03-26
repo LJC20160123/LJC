@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OpenClaw 零基础入门教程 - 智能助手新体验</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 背景渐变 -->
+    <div class="background">
+        <div class="gradient gradient-1"></div>
+        <div class="gradient gradient-2"></div>
+        <div class="gradient gradient-3"></div>
+        <div class="grid-overlay"></div>
+    </div>
+
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                    <path d="M16 2C23.7317 2 29.5 8.26828 29.5 16C29.5 23.7317 23.7317 30 16 30C8.26828 30 2.5 23.7317 2.5 16C2.5 8.26828 8.26828 2 16 2Z" stroke="url(#logo-gradient)" stroke-width="3"/>
+                    <path d="M10 16L14 20L22 12" stroke="url(#logo-gradient)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                    <defs>
+                        <linearGradient id="logo-gradient" x1="2" y1="2" x2="30" y2="30" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#00DC82"/>
+                            <stop offset="1" stop-color="#3B82F6"/>
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <span>OpenClaw 教程</span>
+            </div>
+            <div class="nav-links">
+                <a href="#intro">简介</a>
+                <a href="#install">安装</a>
+                <a href="#basics">基础操作</a>
+                <a href="#advanced">进阶技巧</a>
+                <a href="#faq">常见问题</a>
+            </div>
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="#intro" onclick="toggleMobileMenu()">简介</a>
+            <a href="#install" onclick="toggleMobileMenu()">安装</a>
+            <a href="#basics" onclick="toggleMobileMenu()">基础操作</a>
+            <a href="#advanced" onclick="toggleMobileMenu()">进阶技巧</a>
+            <a href="#faq" onclick="toggleMobileMenu()">常见问题</a>
+        </div>
+    </nav>
+
+    <!-- Hero 区域 -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    零基础入门教程
+                </div>
+                <h1 class="hero-title">
+                    开启 <span class="gradient-text">智能助手</span><br>
+                    新体验
+                </h1>
+                <p class="hero-subtitle">
+                    OpenClaw 是一个自托管的开源 AI 助手平台，让你拥有完全可控的私人 AI 助手。<br>
+                    本教程从零基础开始，带你一步步玩转 OpenClaw。
+                </p>
+                <div class="hero-actions">
+                    <a href="#install" class="btn btn-primary">
+                        <span>开始学习</span>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M6 4L10 8L6 12V4Z" fill="currentColor"/>
+                        </svg>
+                    </a>
+                    <a href="https://github.com/openclaw/openclaw" target="_blank" class="btn btn-secondary">
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                            <path d="M8 0C3.58 0 0 3.58 0 8C0 11.54 2.29 14.53 5.47 15.59C5.87 15.67 6.02 15.42 6.02 15.21C6.02 15.02 6.01 14.39 6.01 13.61C4.08 14.04 3.56 12.95 3.56 12.95C3.2 12.05 2.63 11.75 2.63 11.75C1.92 11.27 2.63 11.27 2.63 11.27C3.33 11.32 3.73 11.99 3.73 11.99C4.31 12.97 5.23 12.69 6.04 12.47C6.12 11.94 6.33 11.59 6.56 11.38C4.75 11.17 2.87 10.5 2.87 7.51C2.87 6.66 3.17 5.96 3.66 5.43C3.58 5.23 3.25 4.31 3.65 3.25C3.65 3.25 4.33 3.05 6.02 4.23C6.71 4.03 7.44 3.93 8.17 3.93C8.9 3.93 9.63 4.03 10.32 4.23C12.01 3.05 12.69 3.25 12.69 3.25C13.09 4.31 12.76 5.23 12.68 5.43C13.17 5.96 13.47 6.66 13.47 7.51C13.47 10.51 11.58 11.16 9.77 11.37C10.22 11.74 10.61 12.43 10.61 13.46C10.61 14.42 10.6 15.02 10.6 15.21C10.6 15.42 10.75 15.67 11.15 15.59C14.33 14.53 16 11.53 16 8C16 3.58 12.42 0 8 0Z" fill="currentColor"/>
+                        </svg>
+                        GitHub 源码
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="terminal">
+                    <div class="terminal-header">
+                        <div class="terminal-dots">
+                            <div class="dot dot-red"></div>
+                            <div class="dot dot-yellow"></div>
+                            <div class="dot dot-green"></div>
+                        </div>
+                        <span>OpenClaw</span>
+                    </div>
+                    <div class="terminal-body">
+                        <div class="line"><span class="prompt">$</span> openclaw --help</div>
+                        <div class="line"><span class="success">🦞 OpenClaw 2026.3.13</span></div>
+                        <div class="line">Self-hosted, self-updating, self-aware</div>
+                        <div class="line"><br></div>
+                        <div class="line"><span class="prompt">$</span> openclaw start</div>
+                        <div class="line"><span class="success">✅ Gateway started successfully</span></div>
+                        <div class="line"><span class="success">🤖 Your AI assistant is ready!</span></div>
+                        <div class="line cursor">▮</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 简介 -->
+    <section id="intro" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>什么是 OpenClaw？</h2>
+                <p>了解 OpenClaw 的核心概念和优势</p>
+            </div>
+            <div class="features">
+                <div class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h3>完全私有可控</h3>
+                    <p>自托管部署，数据完全掌握在自己手中，不用担心隐私泄露</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🧩</div>
+                    <h3>技能扩展系统</h3>
+                    <p>丰富的技能生态，按需安装，功能无限扩展</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🌐</div>
+                    <h3>多模型支持</h3>
+                    <p>支持几乎所有主流大模型，随意切换，不受限制</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💬</div>
+                    <h3>多渠道接入</h3>
+                    <p>支持网页、Telegram、WhatsApp、Discord 等多种聊天渠道</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📝</div>
+                    <h3>原生记忆系统</h3>
+                    <p>自动记录对话，整理记忆，持续学习你的使用习惯</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🚀</div>
+                    <h3>开源免费</h3>
+                    <p>MIT 开源协议，完全免费，社区持续更新</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 安装教程 -->
+    <section id="install" class="section alt">
+        <div class="container">
+            <div class="section-header">
+                <h2>第一步：安装 OpenClaw</h2>
+                <p>零基础也能轻松完成安装</p>
+            </div>
+            <div class="install-steps">
+                <div class="step-item">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>安装 Node.js</h3>
+                        <p>OpenClaw 基于 Node.js 运行，先去官网下载安装：</p>
+                        <div class="code-block">
+                            <span class="code-comment"># 安装后检查版本</span>
+                            <span class="code-line">node --version</span>
+                            <span class="code-comment"># 需要 v20 或更高版本</span>
+                        </div>
+                        <a href="https://nodejs.org/" target="_blank" class="link-card">
+                            🔗 前往 Node.js 官网下载
+                        </a>
+                    </div>
+                </div>
+                <div class="step-item">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>安装 OpenClaw</h3>
+                        <p>打开终端/命令提示符，执行以下命令：</p>
+                        <div class="code-block">
+                            <span class="code-line">npm install -g openclaw</span>
+                        </div>
+                        <p>等待安装完成，这可能需要几分钟时间。</p>
+                    </div>
+                </div>
+                <div class="step-item">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>验证安装</h3>
+                        <p>安装完成后，检查是否安装成功：</p>
+                        <div class="code-block">
+                            <span class="code-line">openclaw --version</span>
+                            <span class="output">🦞 OpenClaw 2026.3.13</span>
+                        </div>
+                        <p>如果输出版本号，说明安装成功！</p>
+                    </div>
+                </div>
+                <div class="step-item">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>初始化配置</h3>
+                        <p>运行初始化向导：</p>
+                        <div class="code-block">
+                            <span class="code-line">openclaw init</span>
+                        </div>
+                        <p>按照提示一步步配置你的模型 API Key 即可。</p>
+                        <div class="tip-box">
+                            <strong>💡 提示：</strong>如果你有多个模型 API，可以都配置上，OpenClaw 支持自动 fallback。
+                        </div>
+                    </div>
+                </div>
+                <div class="step-item">
+                    <div class="step-number">5</div>
+                    <div class="step-content">
+                        <h3>启动 OpenClaw</h3>
+                        <p>配置完成后，启动网关服务：</p>
+                        <div class="code-block">
+                            <span class="code-line">openclaw gateway start</span>
+                        </div>
+                        <p>启动成功后，打开浏览器访问 <code>http://localhost:2613</code> 就可以开始使用了！</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 基础操作 -->
+    <section id="basics" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>基础操作指南</h2>
+                <p>掌握常用命令，玩转 OpenClaw</p>
+            </div>
+            <div class="command-grid">
+                <div class="command-card">
+                    <code>openclaw status</code>
+                    <p>查看当前系统状态，包括模型配置、网关运行状态</p>
+                </div>
+                <div class="command-card">
+                    <code>openclaw gateway start</code>
+                    <p>启动 OpenClaw 网关服务</p>
+                </div>
+                <div class="command-card">
+                    <code>openclaw gateway stop</code>
+                    <p>停止网关服务</p>
+                </div>
+                <div class="command-card">
+                    <code>openclaw gateway restart</code>
+                    <p>重启网关服务，应用新配置</p>
+                </div>
+                <div class="command-card">
+                    <code>openclaw models list</code>
+                    <p>列出所有已配置的模型</p>
+                </div>
+                <div class="command-card">
+                    <code>openclaw models set &lt;model&gt;</code>
+                    <p>切换默认模型</p>
+                </div>
+                <div class="command-card">
+                    <code>openclaw update</code>
+                    <p>更新 OpenClaw 到最新版本</p>
+                </div>
+                <div class="command-card">
+                    <code>openclaw doctor</code>
+                    <p>诊断系统问题，自动修复常见错误</p>
